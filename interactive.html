@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANC Interactive Quiz</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; text-align: center; }
+        .question { margin-bottom: 20px; }
+        .options { display: flex; flex-direction: column; }
+        .option { margin: 5px 0; padding: 10px; border: 1px solid #ddd; border-radius: 4px; cursor: pointer; }
+        .option:hover { background-color: #f0f0f0; }
+        .option.selected { background-color: #d4edda; border-color: #c3e6cb; }
+        .option.correct { background-color: #d4edda; }
+        .option.incorrect { background-color: #f8d7da; }
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        #result { margin-top: 20px; font-weight: bold; }
+        #next { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive Quiz: Antenatal Care (ANC) and SDG</h1>
+        <div id="quiz">
+            <div class="question">
+                <p id="question-text">Loading question...</p>
+                <div class="options" id="options"></div>
+            </div>
+            <button id="submit">Submit Answer</button>
+            <button id="next">Next Question</button>
+        </div>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                question: "What does ANC stand for?",
+                options: ["Antenatal Care", "Annual Nursing Check", "Advanced Neonatal Care", "Antibiotic Nursing Course"],
+                correct: 0
+            },
+            {
+                question: "How many ANC contacts does WHO recommend?",
+                options: ["4", "6", "8", "10"],
+                correct: 2
+            },
+            {
+                question: "Which SDG target focuses on maternal mortality?",
+                options: ["3.1", "3.2", "3.3", "3.4"],
+                correct: 0
+            },
+            {
+                question: "In India, ANC is part of which mission?",
+                options: ["Digital India", "Swachh Bharat", "National Health Mission", "Make in India"],
+                correct: 2
+            },
+            {
+                question: "What is a key component of ANC?",
+                options: ["Monthly shopping", "Regular health check-ups", "Daily exercise only", "Weekly parties"],
+                correct: 1
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let selectedOption = null;
+
+        function loadQuestion() {
+            const q = questions[currentQuestion];
+            document.getElementById('question-text').textContent = q.question;
+            const optionsDiv = document.getElementById('options');
+            optionsDiv.innerHTML = '';
+            q.options.forEach((option, index) => {
+                const optionDiv = document.createElement('div');
+                optionDiv.className = 'option';
+                optionDiv.textContent = option;
+                optionDiv.onclick = () => selectOption(index, optionDiv);
+                optionsDiv.appendChild(optionDiv);
+            });
+            selectedOption = null;
+            document.getElementById('submit').style.display = 'inline-block';
+            document.getElementById('next').style.display = 'none';
+            document.getElementById('result').textContent = '';
+        }
+
+        function selectOption(index, element) {
+            const options = document.querySelectorAll('.option');
+            options.forEach(opt => opt.classList.remove('selected'));
+            element.classList.add('selected');
+            selectedOption = index;
+        }
+
+        function submitAnswer() {
+            if (selectedOption === null) {
+                alert('Please select an answer!');
+                return;
+            }
+
+            const q = questions[currentQuestion];
+            const options = document.querySelectorAll('.option');
+
+            if (selectedOption === q.correct) {
+                options[selectedOption].classList.add('correct');
+                score++;
+                document.getElementById('result').textContent = 'Correct!';
+            } else {
+                options[selectedOption].classList.add('incorrect');
+                options[q.correct].classList.add('correct');
+                document.getElementById('result').textContent = 'Incorrect. The correct answer is: ' + q.options[q.correct];
+            }
+
+            document.getElementById('submit').style.display = 'none';
+            document.getElementById('next').style.display = 'inline-block';
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            if (currentQuestion < questions.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            document.getElementById('quiz').innerHTML = '<h2>Quiz Complete!</h2>';
+            document.getElementById('result').textContent = `Your score: ${score}/${questions.length}`;
+            if (score === questions.length) {
+                document.getElementById('result').textContent += ' Perfect! Excellent knowledge of ANC.';
+            } else if (score >= questions.length * 0.8) {
+                document.getElementById('result').textContent += ' Great job! You have a good understanding.';
+            } else {
+                document.getElementById('result').textContent += ' Keep studying! Review the chapters for better understanding.';
+            }
+        }
+
+        document.getElementById('submit').onclick = submitAnswer;
+        document.getElementById('next').onclick = nextQuestion;
+
+        loadQuestion();
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+Learning Video Script: Antenatal Care (ANC) and Sustainable Development Goals (SDG)
+
+[Opening Scene: Soft music, title screen with SDG 3 icon and pregnant woman silhouette]
+Narrator: "Welcome to our educational video on Antenatal Care and its connection to Sustainable Development Goal 3. Let's explore how quality care during pregnancy can ensure healthy lives for mothers and babies worldwide."
+
+[Scene 1: Introduction - 30 seconds]
+[Visual: Animation of pregnancy timeline]
+Narrator: "Antenatal Care, or ANC, is the medical care provided to pregnant women throughout their pregnancy. It includes regular check-ups, health education, and interventions to prevent complications and promote healthy outcomes for both mother and child."
+
+[Visual: Statistics on screen]
+Narrator: "ANC is crucial because it can prevent up to 70% of maternal deaths and significantly reduce newborn mortality."
+
+[Scene 2: Components of ANC - 45 seconds]
+[Visual: Icons for each component]
+Narrator: "Key components of ANC include: initial assessment and registration, regular monitoring of blood pressure and weight, laboratory tests for anemia and infections, nutritional supplements like iron and folic acid, health education on danger signs, and ultrasound scans to monitor fetal development."
+
+[Visual: WHO logo]
+Narrator: "The World Health Organization recommends a minimum of eight ANC contacts, moving away from the traditional four-visit model to provide more comprehensive care."
+
+[Scene 3: ANC and SDG 3 - 45 seconds]
+[Visual: SDG 3 targets animation]
+Narrator: "ANC directly supports Sustainable Development Goal 3, which aims to ensure healthy lives and promote well-being for all. Specifically, ANC contributes to Target 3.1: reducing maternal mortality, Target 3.2: ending preventable newborn deaths, and Target 3.7: ensuring universal access to reproductive health services."
+
+[Visual: Global map with progress indicators]
+Narrator: "Since 1990, global maternal mortality has decreased by 38%, largely due to improved ANC coverage. However, progress is uneven, with low-income countries facing greater challenges."
+
+[Scene 4: Challenges and Solutions - 45 seconds]
+[Visual: Images of rural clinics and urban hospitals]
+Narrator: "Challenges in ANC delivery include access barriers in rural areas, shortage of skilled providers, and cultural stigmas. Best practices include community engagement through local health workers, use of digital tools for remote monitoring, and integrated services that combine ANC with nutrition and mental health support."
+
+[Scene 5: ANC in India - 30 seconds]
+[Visual: Indian flag, NHM logo]
+Narrator: "In India, ANC is delivered through the National Health Mission. Programs like Janani Suraksha Yojana provide cash incentives for institutional deliveries, and Pradhan Mantri Surakshit Matritva Abhiyan offers fixed-day ANC services."
+
+[Visual: Statistics]
+Narrator: "India has made significant progress, with ANC coverage at 79% and institutional deliveries at 89%. However, rural-urban disparities remain a concern."
+
+[Scene 6: Case Study - 30 seconds]
+[Visual: Rural Indian village scenes]
+Narrator: "In a case from rural Uttar Pradesh, community-based ANC interventions increased coverage from 40% to 85%, reduced maternal mortality by 30%, and improved neonatal outcomes. Key factors included training local ASHAs and providing telemedicine support."
+
+[Scene 7: Conclusion and Call to Action - 30 seconds]
+[Visual: Hopeful images of healthy mothers and babies]
+Narrator: "ANC is a powerful tool for achieving SDG 3. By investing in quality ANC services, we can save lives and build healthier communities. Remember, every pregnancy deserves the best possible care."
+
+[Closing Scene: Call to action text, contact information]
+Narrator: "Thank you for watching. For more information, visit WHO and MoHFW websites. Together, let's ensure healthy lives for all."
+
+[End credits with music fade out]
+
+Video Specifications:
+- Duration: 5-6 minutes
+- Style: Educational, engaging animations
+- Voice: Clear, professional female narrator
+- Background music: Soft, uplifting instrumental
